@@ -1,0 +1,13 @@
+type SummaryCardProps = {
+  title: string;
+  value: number | string;
+};
+
+export default function SummaryCard({ title, value }: SummaryCardProps) {
+  return (
+    <div className="bg-white p-6 shadow rounded-xl border">
+      <h3 className="text-gray-600 text-sm">{title}</h3>
+      <p className="text-2xl font-semibold mt-2">{value}</p>
+    </div>
+  );
+}
